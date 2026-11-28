@@ -13,6 +13,9 @@ pyenv() {
   command pyenv "$@"
 }
 
+# cargo (rust): PATH + entorno. Antes estaba en .zshenv; .zshenv debe ser mínimo.
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+
 # PATH entries (kept first occurrence, rest appended only if missing)…
 for p in "$HOME/.local/bin" "$HOME/.npm-global/bin" "$HOME/go/bin" "$HOME/.pyenv/bin" "/usr/sbin" "$HOME/Android/Sdk/platform-tools"; do
   case ":$PATH:" in

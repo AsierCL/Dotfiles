@@ -16,9 +16,3 @@ alias vpnon="sudo wg-quick up ArchPavillon"
 alias vpnoff="sudo wg-quick down ArchPavillon"
 alias obsidian="env --unset=WAYLAND_DISPLAY obsidian --enable-features=UseOzonePlatform --ozone-platform=x11"
 alias browse="zen-browser"
-
-gp() {
-  git add .
-  git commit -m "$1"
-  git push
-}

@@ -1,5 +1,17 @@
 ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern)
 
+# fzf: Ctrl+R historial, Ctrl+T insertar rutas, Alt+C cd. Fuente antes del resto.
+[ -f /usr/share/fzf/key-bindings.zsh ] && source /usr/share/fzf/key-bindings.zsh
+[ -f /usr/share/fzf/completion.zsh ] && source /usr/share/fzf/completion.zsh
+# fd para listar rutas (respeta .gitignore, mucho más rápido que find)
+export FZF_DEFAULT_COMMAND='fd --type f --hidden --follow --exclude .git'
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_ALT_C_COMMAND='fd --type d --hidden --follow --exclude .git'
+export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border --info=inline'
+# vista previa en Ctrl+T / Alt+C con bat (ficheros) y eza/lsd (dirs)
+export FZF_CTRL_T_OPTS="--preview 'bat --style=numbers --color=always --line-range :300 {} 2>/dev/null || lsd -la --color=always {} 2>/dev/null'"
+export FZF_ALT_C_OPTS="--preview 'lsd -la --color=always {} 2>/dev/null'"
+
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-sudo/sudo.plugin.zsh
