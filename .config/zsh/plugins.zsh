@@ -1,5 +1,15 @@
 ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern)
 
+# Sistema de completado de zsh (compinit): este equipo NO tiene /etc/zsh/zshrc
+# (en Arch es quien normalmente lo llama), y fzf-tab/fzf-** lo requieren.
+# Con dump <24h usa la vía rápida (-C).
+autoload -Uz compinit
+if [[ -n ~/.zcompdump(#qN.mh+24) ]]; then
+  compinit
+else
+  compinit -C
+fi
+
 # fzf: Ctrl+R historial, Ctrl+T insertar rutas, Alt+C cd. Fuente antes del resto.
 [ -f /usr/share/fzf/key-bindings.zsh ] && source /usr/share/fzf/key-bindings.zsh
 [ -f /usr/share/fzf/completion.zsh ] && source /usr/share/fzf/completion.zsh
