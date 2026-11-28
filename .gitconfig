@@ -1,0 +1,26 @@
+[init]
+	defaultBranch = main
+[fetch]
+	prune = true
+[user]
+	email = asiercl.05@gmail.com
+	name = AsierCL
+[core]
+	editor = code --wait
+	pager = delta || cat
+[interactive]
+	diffFilter = delta --color-only || cat
+[delta]
+	navigate = true
+	side-by-side = true
+	merge-conflict-style = zdiff3
+[merge]
+	conflictstyle = zdiff3
+[diff]
+	colorMoved = default
+[pull]
+	rebase = true
+[rerere]
+	enabled = true
+[push]
+	autoSetupRemote = true

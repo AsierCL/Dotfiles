@@ -1,0 +1,152 @@
+{
+    // Git configs
+    "git.autofetch": true,
+    "git.openRepositoryInParentFolders": "never",
+
+    "editor.linkedEditing": true,
+    "workbench.iconTheme": "symbols",
+    "workbench.colorTheme": "One Dark Pro Darker",
+    "oneDarkPro.bold": true,
+    "oneDarkPro.vivid": true,
+    "workbench.activityBar.location": "hidden",
+
+    // Menu de opciones
+    "window.menuBarVisibility": "hidden",
+
+    // Barra superior con archivos abiertos
+    "workbench.editor.showTabs": "single",
+    "editor.minimap.showSlider": "mouseover",
+
+    // Barra inferior
+    "workbench.statusBar.visible": false,
+
+    // Barra lateral derecha
+    "workbench.sideBar.location": "right",
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.overviewRulerBorder": false,
+
+    // Identacion de archivos y eliminacion de guias
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.tree.renderIndentGuides": "none",
+    "workbench.tree.indent": 8,
+    "explorer.confirmDragAndDrop": false,
+    "window.customTitleBarVisibility": "never",
+    "window.titleBarStyle": "native",
+
+    // Numeros de linea relativos (nvim style)
+    "editor.lineNumbers": "relative",
+    "editor.renderLineHighlight": "none",
+
+    // Eliminar palabras similares
+    "editor.occurrencesHighlight": "off",
+
+    // Auto save
+    "files.autoSave": "onFocusChange",
+
+    // Cursor
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.minimap.autohide": "mouseover",
+
+    // Fuentes y tamaños
+    "editor.fontSize": 14,
+    "editor.lineHeight": 20,
+    "editor.fontFamily": "FantasqueSansM Nerd Font Mono",
+    "editor.fontLigatures": true,
+
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "comment",
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            }
+        ]
+    },
+
+    // Tabulaciones y espacios
+
+    // Source - https://stackoverflow.com/a/29972553
+    // Posted by Alex Dima, modified by community. See post 'Timeline' for change history
+    // Retrieved 2026-03-06, License - CC BY-SA 4.0
+
+    // The number of spaces a tab is equal to. This setting is overridden
+    // based on the file contents when `editor.detectIndentation` is true.
+    "editor.tabSize": 4,
+
+    // Insert spaces when pressing Tab. This setting is overriden
+    // based on the file contents when `editor.detectIndentation` is true.
+    "editor.insertSpaces": true,
+
+    // When opening a file, `editor.tabSize` and `editor.insertSpaces`
+    // will be detected based on the file contents. Set to false to keep
+    // the values you've explicitly set, above.
+    "editor.detectIndentation": false,
+
+
+    // Eliminacion de espacios en blanco al guardar
+    "files.trimTrailingWhitespace": true,
+
+    // Agregar nueva linea al final del archivo
+    "files.insertFinalNewline": true,
+
+    // Ignorar recomendaciones de extensioneeditor.insertSpacess
+    "extensions.ignoreRecommendations": true,
+
+    // Custom UI
+    "custom-ui-style.stylesheet": {
+    ".notification-toast": "box-shadow: none !important",
+    ".quick-input-widget.show-file-icons": "box-shadow: none !important",
+    ".quick-input-widget": "top: 50% !important; left: 50% !important; transform: translate(-50%, -50%) !important; width: 50% !important;",
+    ".quick-input-list .scrollbar": "display: none",
+    ".monaco-action-bar.quick-input-inline-action-bar": "display: none",
+    ".editor-widget.find-widget": "box-shadow: none; border-radius: 4px",
+    ".quick-input-titlebar": "background: #100B15 !important",
+    ".monaco-workbench .part.editor > .content .editor-group-container > .title.title-border-bottom:after": "display: none",
+    ".monaco-scrollable-element > .shadow.top": "display: none",
+    ".sidebar .title-label": "padding: 0 !important",
+    ".sidebar": "border: none !important",
+    ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "outline: none !important",
+    ".monaco-list-row.focused": "outline: none !important",
+    ".monaco-editor .scroll-decoration": "display: none",
+    ".title-actions": "display: none !important",
+    ".title.show-file-icons .label-container .monaco-icon-label.file-icon": "justify-content: center; padding: 0 !important",
+    ".title .monaco-icon-label:after": "margin-right: 0",
+    ".monaco-workbench .part.editor > .content .editor-group-container > .title > .label-container > .title-label": "padding-left: 60px"
+    },
+    // Extensiones code autogeneradas
+    "CodeGPT.model": "gpt-4",
+    "CodeGPT.query.language": "Spanish",
+    "CodeGPT.temperature": 1,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.clearPreviousOutput": true,
+    "cmake.showOptionsMovedNotification": false,
+    "auto-rename-tag.activationOnLanguage": [
+        "*"
+    ],
+
+    "database-client.autoSync": true,
+    "chat.instructionsFilesLocations": {
+        ".github/instructions": true,
+        ".claude/rules": true,
+        "~/.copilot/instructions": true,
+        "~/.claude/rules": true,
+        "/tmp/postman-collections-post-response.instructions.md": true,
+        "/tmp/postman-collections-pre-request.instructions.md": true,
+        "/tmp/postman-folder-post-response.instructions.md": true,
+        "/tmp/postman-folder-pre-request.instructions.md": true,
+        "/tmp/postman-http-request-post-response.instructions.md": true,
+        "/tmp/postman-http-request-pre-request.instructions.md": true
+    },
+    "liveServer.settings.donotShowInfoMsg": true,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "chat.tools.terminal.autoApprove": {
+        "./mvnw": true
+    },
+    "chat.viewSessions.orientation": "stacked"
+}

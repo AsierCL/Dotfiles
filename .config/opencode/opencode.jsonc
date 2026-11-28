@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "figma": {
+        "type": "local",
+        "command": [
+          "/usr/sbin/node",
+          "/home/osbby/.local/share/opencode/figma-mcp-proxy/dist/stdio-proxy.js"
+        ]
+      }
+    }
+  }
+}

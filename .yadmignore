@@ -81,3 +81,12 @@
 .config/virt-viewer/
 .config/visidata/
 .config/xarchiver/
+
+# Plugins git internals (the source itself IS tracked)
+.config/zsh/fzf-tab/.git/
+
+# fzf-tab: solo runtime (sin CI/tests/modulo C del upstream)
+.config/zsh/fzf-tab/.github/
+.config/zsh/fzf-tab/test/
+.config/zsh/fzf-tab/modules/
+.config/zsh/fzf-tab/.gitignore

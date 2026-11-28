@@ -1,0 +1,9 @@
+[Unit]
+Description=Aviso diario de actualizaciones pendientes
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target

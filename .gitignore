@@ -4,10 +4,12 @@
 .bash_history
 .zsh_history
 .gnupg/
-.ssh/
+.ssh/*
+!.ssh/config
 .config/gh/hosts.yml
 .config/opencode/auth.json
 .config/opencode/credentials.json
+.config/opencode/service.json
 
 # Local environment overrides
 .env
