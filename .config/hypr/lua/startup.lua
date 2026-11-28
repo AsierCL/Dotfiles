@@ -19,6 +19,10 @@ hl.on("hyprland.start", function()
   -- Bar / applets (nm-applet, swaync, blueman-applet were commented out)
   hl.exec_cmd("waybar")
 
+  -- Polkit: agente de autenticación (diálogos de contraseña para apps GUI:
+  -- montar discos, GParted, impresoras...). Sin esto, polkitd deniega en silencio.
+  hl.exec_cmd("hyprpolkitagent")
+
   -- Clipboard manager
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")
