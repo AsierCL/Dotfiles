@@ -12,6 +12,11 @@ export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border --info=inline'
 export FZF_CTRL_T_OPTS="--preview 'bat --style=numbers --color=always --line-range :300 {} 2>/dev/null || lsd -la --color=always {} 2>/dev/null'"
 export FZF_ALT_C_OPTS="--preview 'lsd -la --color=always {} 2>/dev/null'"
 
+# fzf-tab: TAB difuso. Cargar tras fzf y ANTES de autosuggestions/syntax-highlighting.
+[ -f "$ZSH_CONFIG/fzf-tab/fzf-tab.plugin.zsh" ] && source "$ZSH_CONFIG/fzf-tab/fzf-tab.plugin.zsh"
+# vista previa al completar cd
+zstyle ':fzf-tab:complete:cd:*' fzf-preview 'lsd -la --color=always $realpath 2>/dev/null'
+
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-sudo/sudo.plugin.zsh
