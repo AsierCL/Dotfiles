@@ -1,0 +1,6 @@
+[screencopy]
+# Fix compartir pantalla desde Vesktop/Electron: el stream DMA-BUF moría al
+# instante ("Sharing initialized" -> "Stream destroyed"). SHM = memoria
+# compartida en vez de dmabuf; algo más de CPU pero compatible con todos.
+# Para revertir: borra este fichero y reinicia el portal.
+force_shm = true
