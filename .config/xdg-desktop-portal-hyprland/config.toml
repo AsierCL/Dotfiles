@@ -4,3 +4,6 @@
 # compartida en vez de dmabuf; algo más de CPU pero compatible con todos.
 # Para revertir: borra este fichero y reinicia el portal.
 force_shm = true
+# Deja al selector de Vesktop ofrecer sus 144 fps (tu OMEN es 144 Hz);
+# el portal por defecto recorta a 60.
+max_fps = 144
